@@ -1,0 +1,15 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256: 2513ba3d95fc7677c8726309db65c17e2818ed0b9e42e9b23b8f4f5c555dab1c -->
+# CITADEL 0.3.0-alpha.1 — integration and storage candidate
+Beacon Computing Initiative · Chance Joaquin Boone · CJB-DEV-2026-12
+
+This is still a browser-backed local development workspace, not a dedicated native desktop or production SaaS. BCILock deferred, Flux excluded, no substitute AI. Original Terminal, Messages, Governance runtime and qualified Chronos/ORBIT11 are not bundled. SEC-OPS uses the existing pinned local Nexus binding if configured. Existing plaintext Alpha data is not migrated or erased.
+
+## New storage
+The storage plan recalculates against the actual filesystem on each application write; a 15% reserve (minimum 64 MiB), 8 MiB headroom, and Chromium cache target (up to 512 MiB) are enforced or requested as applicable. This is not a filesystem quota: concurrent writers, browser data and external applications may exceed it. The installation ID is a random UUID, not an authentication key.
+
+Install gocryptfs via your distribution if needed. Run `bci-citadel-alpha030 --storage init` and `bci-citadel-alpha030 --storage unlock` in a terminal; each prompts for a passphrase. Retain recovery material offline. Launch `bci-citadel-alpha030` (defaults to requiring the protected mount). Use `--preview` for the original non-sensitive plaintext Alpha workspace. No automatic data migration. The protected mount contains CITADEL SQLite and browser profiles; external application launches and SEC-OPS invocation are deliberately held in protected mode pending per-app isolation. Exported files, OS keyring, swap, external downloads and independent apps are not necessarily protected. Never force unmount while applications are running. After closing all windows and stopping the core, use `fusermount3 -u` on the workspace path displayed by `--storage status` (or fusermount on older systems). If unmount reports busy, investigate rather than force it. gocryptfs and its FUSE runtime are external prerequisites, not bundled. No real FUSE test in this environment.
+
+## Qualification
+`--qualify` tests a synthetic local HTTP browser page and a bubblewrap namespace fixture; `--qualify --public-web` additionally tests HTTPS example.com if the local probe passes. Probes use a disposable browser profile, never a personal browser profile or sandbox/TLS bypass. A passing fixture does not qualify the browser sandbox or native apps. Install distribution Chromium and bubblewrap separately if absent. `--integration-audit` lists candidate native bindings and historical registry verification; no original application is automatically trusted. `--doctor` and `--bind` retain existing explicit executable binding logic for plaintext preview only. Do not bind arbitrary commands or unreviewed sources.
+
+No ISO, native desktop session, Chromium fork, remote messaging, E2EE, production tenant isolation or deployment is included. Follow WORKSTATION-INTEGRATION.md for actual source review and end-to-end testing.

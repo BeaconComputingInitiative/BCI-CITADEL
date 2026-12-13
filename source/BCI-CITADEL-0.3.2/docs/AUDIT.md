@@ -1,0 +1,11 @@
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256: cbfad5fa56a5963e15ab4175e949219028743237bdedb7e19857c377f37b2627 -->
+# BCI CITADEL — Alpha 0.2.4 audit and branding
+
+Developer: Chance Joaquin Boone. Developer Seal: CJB-DEV-2026-12.
+
+- Scope: local alpha source only, not the separate native BCI repositories. Single-user loopback service; bearer token and Origin checks; CSP; no shell interpretation of HTTP data; managed execution remains HOLD. The browser launch uses a separate profile and retains Chromium default sandbox and certificate checking. These are configuration controls, not proof of operating-system sandbox isolation.
+- Native launches use explicitly hash-bound executable paths and reject duplicate launches while the child remains active; native programs run with the user's normal OS privileges. Dependencies and descendant processes are not sandboxed or attested. Single-instance lock applies to the revised service only; stop any older alpha before starting this version. Process exit and child detachment require future supervision. No access to actual native app code or runtime for interoperability qualification.
+- APERTURE is not bundled; the shell uses installed Chromium-family software. Public DNS and Internet connectivity could not be verified in the build environment. No Chromium sandbox bypass flags are included.
+- No encryption at rest, dynamic storage provisioning, multi-tenant isolation, E2EE or real Chronos backend yet. Do not use with sensitive data. Existing audit chain is not signed or externally anchored. A hash is not a developer signature.
+- Boot uses the available provisional lighthouse SVG; original BCI artwork not present. Preferred fonts are used when installed. The shell is browser-backed, not a standalone compositor.
+- Each manifest-listed file has an embedded SHA-256 of its bytes with the embedded digest field normalized to 64 ASCII zeroes. SHA256SUMS contains hashes of actual complete file bytes and excludes itself. This avoids an impossible self-referential ordinary digest. The installer embeds the exact archive digest and has a detached whole-file hash. The manifest is not signed.
