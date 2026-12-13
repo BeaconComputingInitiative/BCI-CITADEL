@@ -1,0 +1,14 @@
+# BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256: 41d5fed20231c8c9fb7c8b3c19216839ec73847784d4157bf72b72c997050b2a
+# Optional user-session candidate. Not installed or enabled by this repository.
+[Unit]
+Description=BCI CITADEL protected desktop candidate 0.4.2
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+UMask=0077
+ExecStart=%h/.local/bin/bci-citadel-alpha042 --protected --fullscreen
+Restart=no
+KillMode=control-group
+TimeoutStopSec=40s
