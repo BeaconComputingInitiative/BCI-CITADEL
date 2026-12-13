@@ -1,4 +1,4 @@
-<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256: 59d90069783b4a6419e87bfff6c18beb1b3e7bbff108624815bfdb428f30561a -->
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256 (body): 7fef747d7c55a77ad7bb570075aaad56858c903dfa446ad14d1f017d4105b6ee -->
 # B C I &nbsp; C I T A D E L
 
 **OBSIDIAN / GOLDEN GATE**
@@ -10,6 +10,22 @@ CITADEL is a local-first computing and software engineering environment develope
 **Frozen development baseline: 0.4.3-alpha.5 | December 13, 2026 | Production HOLD**
 
 [Baseline identity and qualification](docs/BASELINE-043A5.md) | [Desktop screenshot index](docs/screenshots/README.md)
+
+## Enterprise product direction
+
+CITADEL is a local-first enterprise computing and software engineering platform designed to unify governed intelligence, sandboxed development, secure communications, data management and organizational operations. Its Ubuntu-based desktop is the workspace, not the underlying foundational model.
+
+| Intended offering | Target |
+| --- | --- |
+| Standalone ORBIT11 | Foundational modular intelligence, separately qualified |
+| CITADEL + CHRONOS | Small-to-mid-sized software development companies; coding and personalized desktop assistance |
+| CITADEL + ZIA | Business or industry-specific intelligence derived from ORBIT11 |
+
+The offerings are consultative configurations, not released products or pricing commitments. ZIA is a specialization direction, not an installed application or qualified model. FORGE is intended to provide a persistent, isolated IDE with syntax-aware editing, automatic indentation and a development toolchain aligned with Terminal; the frozen baseline contains only its launcher entry.
+
+A customer-hosted installation is intended to expose one customer-controlled, explicitly authorized management gateway for maintenance, troubleshooting and beta feedback. Its protocol and port are not finalized. Routine beta telemetry is performance-focused and must exclude customer content and identifiers before leaving customer infrastructure. No hidden vendor access, unrestricted remote execution, automatic training-data collection or always-open management port is authorized. The management gateway is a design requirement, not a feature of this preview.
+
+See [ORBIT11](https://github.com/BeaconComputingInitiative/BCI-Orbit11) and [CHRONOS](https://github.com/BeaconComputingInitiative/BCI-Chronos) for the intelligence lineage.
 
 ## Frozen desktop scope
 
