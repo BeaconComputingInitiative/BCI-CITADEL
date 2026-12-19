@@ -1,4 +1,4 @@
-<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256 (body): 689d24a325057ee8a3eb2525332e7a2bdbb743802dded83143b4099cbf7df8fd -->
+<!-- BEACON COMPUTING INITIATIVE | Developer: Chance Joaquin Boone | Developer Seal: CJB-DEV-2026-12 | Embedded-SHA256 (body): 4697681a8acd0261357bd6879489c6a58b1976836ff642a3c4c103b2d40e1d5b -->
 # B C I &nbsp; C I T A D E L
 
 **OBSIDIAN / GOLDEN GATE**
@@ -10,6 +10,10 @@ CITADEL is a local-first computing and software engineering environment develope
 **Frozen development baseline: 0.4.3-alpha.5 | December 13, 2026 | Production HOLD**
 
 [Baseline identity and qualification](docs/BASELINE-043A5.md) | [Desktop screenshot index](docs/screenshots/README.md)
+
+**Official website:** [Beacon Computing Initiative](https://beaconcomputinginitiative.com/) · [Explore CITADEL](https://beaconcomputinginitiative.com/citadel.html) · [Research and collaboration](https://beaconcomputinginitiative.com/#connect)
+
+**Current public portfolio (2026-12-19):** [DEMETER & IRIS](https://beaconcomputinginitiative.com/demeter/) research and [CITADEL ZIA](https://beaconcomputinginitiative.com/citadel-zia/) development. The frozen baseline and historical integration targets below remain unchanged; these are research and development directions, not qualified commercial releases.
 
 ## CITADEL desktop preview
 
